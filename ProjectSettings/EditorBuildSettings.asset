@@ -8,6 +8,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Byggen/Scenes/StartMenu.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Byggen/Scenes/Backstory.unity
+    guid: 3af8770ca15c87840811fd4cb385d8e1
+  - enabled: 1
+    path: Assets/Byggen/Scenes/Game.unity
+    guid: 5d432bd2388a03141be342fd2392b3fe
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

@@ -12,7 +12,7 @@ public class Dialogue : MonoBehaviour
     [SerializeField] private UnityEvent onStartDialogue;
     [SerializeField] private UnityEvent onEndDialogue;
 
-    private int currentIndex = -1;
+    private int currentIndex = -2;
 
 
     public void NextDialogue()
@@ -36,7 +36,7 @@ public class Dialogue : MonoBehaviour
         {
             textBox.text = "";
             onEndDialogue?.Invoke();
-            currentIndex = -1;
+            currentIndex = -2;
             nextButton?.onClick.RemoveListener(NextDialogue);
         }
     }
