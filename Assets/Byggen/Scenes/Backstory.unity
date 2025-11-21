@@ -301,7 +301,7 @@ MonoBehaviour:
   nextButton: {fileID: 1095278938}
   dialogue:
   - A day just like any other.
-  - Or so I thought, until...
+  - Just collecting coins.
   onStartDialogue:
     m_PersistentCalls:
       m_Calls: []
