@@ -1,15 +1,16 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Serialization;
 
-public class playerAnimations : MonoBehaviour
+public class PlayerAnimations : MonoBehaviour
 {
-    public InputActionAsset PlayerInput;
+    [FormerlySerializedAs("PlayerInput")] public InputActionAsset playerInput;
     public Animator playerAnimator;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        if (PlayerInput.FindAction("Move").IsPressed())
+        if (playerInput.FindAction("Move").IsPressed())
         {
             playerAnimator.SetBool("walk", true);
         }
@@ -18,7 +19,7 @@ public class playerAnimations : MonoBehaviour
             playerAnimator.SetBool("walk", false);
         }
         
-        if (PlayerInput.FindAction("Jump").IsPressed())
+        if (playerInput.FindAction("Jump").IsPressed())
         {
             playerAnimator.SetBool("jump", true);
         }
