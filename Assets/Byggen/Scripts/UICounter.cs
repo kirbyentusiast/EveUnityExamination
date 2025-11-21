@@ -33,7 +33,7 @@ public class UICounter : MonoBehaviour
     // Compares a number (other), if they are the same - invoke the onComparedAndTrue Unity Event
     public void CompareCounter(int other)
     {
-        if (other == 1)
+        if (other == 3)
         {
             onComparedAndTrue.Invoke();
         }
